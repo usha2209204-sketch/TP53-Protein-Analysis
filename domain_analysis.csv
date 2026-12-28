@@ -1,0 +1,18 @@
+Signature_ID,Signature_Description,Start,End,InterPro_ID,InterPro_Description
+G3DSA:2.60.40.720,-,95,294,IPR012346,"p53/RUNT-type transcription factor, DNA-binding domain superfamily"
+G3DSA:4.10.170.10,p53-like tetramerisation domain,319,360,IPR036674,p53-like tetramerisation domain superfamily
+cd08367,P53 DNA-binding domain,109,288,IPR011615,"p53, DNA-binding domain"
+PTHR11447,CELLULAR TUMOR ANTIGEN P53,3,369,IPR002117,p53 tumour suppressor family
+PR00386,-,116,142,IPR002117,p53 tumour suppressor family
+PR00386,-,158,179,IPR002117,p53 tumour suppressor family
+PR00386,-,213,234,IPR002117,p53 tumour suppressor family
+PR00386,-,236,258,IPR002117,p53 tumour suppressor family
+PR00386,-,264,286,IPR002117,p53 tumour suppressor family
+PR00386,-,326,350,IPR002117,p53 tumour suppressor family
+PS00348,p53 family signature,237,249,IPR057064,"p53, central conserved site"
+SSF49417,p53-like transcription factors,97,287,IPR008967,"p53-like transcription factor, DNA-binding domain superfamily"
+SSF47719,p53 tetramerization domain,319,357,IPR036674,p53-like tetramerisation domain superfamily
+PF00870,P53 DNA-binding domain,100,288,IPR011615,"p53, DNA-binding domain"
+PF07710,P53 tetramerisation motif,319,357,IPR010991,"p53, tetramerisation domain"
+PF18521,Transactivation domain 2,35,59,IPR040926,"Cellular tumor antigen p53, transactivation domain 2"
+PF08563,P53 transactivation motif,6,30,IPR013872,"p53, transactivation domain"
